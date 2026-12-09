@@ -9,6 +9,12 @@
 <h1 align="center">Google Antigravity 2.0</h1>
 
 <p align="center">
+  <a href="https://github.com/smartworldarafath/Antigravity_2.0_Windows/releases"><img src="https://img.shields.io/github/downloads/smartworldarafath/Antigravity_2.0_Windows/total?style=for-the-badge&logo=github&color=0ea5e9&label=Downloads" alt="Total Downloads" /></a>
+  <a href="https://hits.sh/github.com/smartworldarafath/Antigravity_2.0_Windows/"><img src="https://hits.sh/github.com/smartworldarafath/Antigravity_2.0_Windows.svg?style=for-the-badge&label=Visits&color=8b5cf6" alt="Total Visits" /></a>
+  <a href="https://github.com/smartworldarafath/Antigravity_2.0_Windows/watchers"><img src="https://img.shields.io/github/watchers/smartworldarafath/Antigravity_2.0_Windows?style=for-the-badge&logo=github&color=10b981&label=Watching" alt="Watching" /></a>
+</p>
+
+<p align="center">
   <strong>The Next-Generation Agentic AI Software Engineering Environment for Windows</strong><br/>
   <em>Powered by Google DeepMind's Gemini Models, Autonomous Subagent Swarms, Extensible Skills, and High-Throughput ConnectRPC Host Architecture.</em>
 </p>
@@ -26,7 +32,6 @@
 </p>
 
 ---
-
 
 <div align="center">
 
@@ -51,13 +56,6 @@
 </p>
 
 </div>
-
-
-<p align="center">
-  <a href="https://github.com/smartworldarafath/Antigravity_2.0_Windows/releases"><img src="https://img.shields.io/github/downloads/smartworldarafath/Antigravity_2.0_Windows/total?style=for-the-badge&logo=github&color=0ea5e9&label=Downloads" alt="Total Downloads" /></a>
-  <a href="https://hits.sh/github.com/smartworldarafath/Antigravity_2.0_Windows/"><img src="https://hits.sh/github.com/smartworldarafath/Antigravity_2.0_Windows.svg?style=for-the-badge&label=Visits&color=8b5cf6" alt="Total Visits" /></a>
-  <a href="https://github.com/smartworldarafath/Antigravity_2.0_Windows/watchers"><img src="https://img.shields.io/github/watchers/smartworldarafath/Antigravity_2.0_Windows?style=for-the-badge&logo=github&color=10b981&label=Watching" alt="Watching" /></a>
-</p>
 
 ## 🎬 Platform Demonstration Video
 
