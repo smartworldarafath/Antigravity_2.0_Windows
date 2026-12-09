@@ -52,6 +52,13 @@
 
 </div>
 
+
+<p align="center">
+  <a href="https://github.com/smartworldarafath/Antigravity_2.0_Windows/releases"><img src="https://img.shields.io/github/downloads/smartworldarafath/Antigravity_2.0_Windows/total?style=for-the-badge&logo=github&color=0ea5e9&label=Downloads" alt="Total Downloads" /></a>
+  <a href="https://hits.sh/github.com/smartworldarafath/Antigravity_2.0_Windows/"><img src="https://hits.sh/github.com/smartworldarafath/Antigravity_2.0_Windows.svg?style=for-the-badge&label=Visits&color=8b5cf6" alt="Total Visits" /></a>
+  <a href="https://github.com/smartworldarafath/Antigravity_2.0_Windows/watchers"><img src="https://img.shields.io/github/watchers/smartworldarafath/Antigravity_2.0_Windows?style=for-the-badge&logo=github&color=10b981&label=Watching" alt="Watching" /></a>
+</p>
+
 ## 🎬 Platform Demonstration Video
 
 Watch Google Antigravity 2.0 in action executing real-time autonomous pair programming, multi-agent delegation, and rich artifact synthesis:
